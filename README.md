@@ -1,4 +1,4 @@
-# PvZ-SaveScamme
+# PvZ-SaveScammer
 # PvZ SaveScammer v1.1-Beta 🛡️
 *By Shadowow8080*
 
