@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PvZ_Save_Scam/1.0.0": {
+        "runtime": {
+          "PvZ_Save_Scam.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PvZ_Save_Scam/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
